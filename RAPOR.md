@@ -1,6 +1,6 @@
 # 1/2 ve 2/1 oran raporu
 
-Güncelleme: 24.12 15:38 (Türkiye saati). Bu ay kullanılan istek: 8/250.
+Güncelleme: 24.12 15:49 (Türkiye saati). Bu ay kullanılan istek: 8/250.
 
 Bu rapor yalnızca kayıt ve test içindir. Hiçbir satır bahis önerisi değildir.
 
@@ -20,12 +20,28 @@ Toplanan maç: 321, sonucu bilinen: 321. Gelen: 1/2 6, 2/1 11.
 
 ### 1. Model gerçeği tutuyor mu?
 
-Beklenen ile gelen yakınsa model sağlam. Hata puanı düşük olan daha iyi tahmin ediyor.
+Beklenen ile gelen yakınsa model sağlam.
 
-| Sonuç | Tahmin | Beklenen (iki yöntem) | Gelen | Model hatası | İY/MS oranının hatası |
-|---|---|---|---|---|---|
-| 1/2 | 179 | 3.5 - 3.6 | 3 | 0.0907 | 0.0914 |
-| 2/1 | 179 | 4.7 - 4.8 | 7 | 0.1602 | 0.1578 |
+| Sonuç | Maç | Beklenen (iki yöntem) | Gelen |
+|---|---|---|---|
+| 1/2 | 315 | 6.5 - 6.6 | 6 |
+| 2/1 | 315 | 8.1 - 8.2 | 10 |
+
+### Oranlar adil orana ne kadar yakın?
+
+%100 başa baş demek. Aday olmak için en az %105 gerekir.
+
+| Şirket | Ne zaman | Oran sayısı | Ortalama | En iyi %5'in sınırı | En yüksek | Aday |
+|---|---|---|---|---|---|---|
+| pinnacle | 24 saat | 80 | %63 | %83 | %86 | 0 |
+| pinnacle | 3 saat | 81 | %65 | %82 | %89 | 0 |
+| pinnacle | 10 dakika | 81 | %65 | %84 | %89 | 0 |
+| bet365 | 24 saat | 360 | %56 | %67 | %71 | 0 |
+| bet365 | 3 saat | 396 | %56 | %68 | %72 | 0 |
+| bet365 | 10 dakika | 360 | %56 | %68 | %79 | 0 |
+| 1xbet | 24 saat | 626 | %65 | %75 | %79 | 0 |
+| 1xbet | 3 saat | 634 | %66 | %76 | %114 | 1 |
+| 1xbet | 10 dakika | 628 | %55 | %68 | %130 | 1 |
 
 ### 2. Geçmişte aday oynansaydı?
 

@@ -13,7 +13,7 @@ import sys
 import time
 import unicodedata
 from datetime import datetime, timedelta, timezone
-from math import exp, factorial, log
+from math import exp, factorial
 
 import numpy as np
 import pandas as pd
@@ -484,23 +484,26 @@ def rapor():
     r += ["", "## Geçmiş test", "", f"Toplanan maç: {len(kl)}, sonucu bilinen: {len(sk)}. Gelen: " +
           ", ".join(f"{t} {sum(son[k['id']] == t for k in sk)}" for t in HEDEF) + "."]
 
-    r += ["", "### 1. Model gerçeği tutuyor mu?", "",
-          "Beklenen ile gelen yakınsa model sağlam. Hata puanı düşük olan daha iyi tahmin ediyor.", "",
-          "| Sonuç | Tahmin | Beklenen (iki yöntem) | Gelen | Model hatası | İY/MS oranının hatası |", "|---|---|---|---|---|---|"]
+    def ref(k, an="son"):
+        return next((x for c in REFERANS if (x := k["o"].get(c, {}).get("adil", {}).get(an))), None)
+
+    r += ["", "### 1. Model gerçeği tutuyor mu?", "", "Beklenen ile gelen yakınsa model sağlam.", "",
+          "| Sonuç | Maç | Beklenen (iki yöntem) | Gelen |", "|---|---|---|---|"]
     for t in HEDEF:
-        x = []
-        for k in sk:
-            for b in REFERANS:
-                s = k["o"].get(b, {})
-                iyms = s.get("an", {}).get("son", {}).get("iyms", {})
-                if "son" in s.get("adil", {}) and len(iyms) == 9:
-                    q = oranli(np.array([1 / f for f in iyms.values()]))[list(iyms).index(t)]
-                    x.append((*s["adil"]["son"][t], q, son[k["id"]] == t))
-                    break
+        x = [(*p[t], son[k["id"]] == t) for k in sk if (p := ref(k))]
         if x:
-            ll = lambda i: np.mean([-log(max(z[i], 1e-6) if z[3] else 1 - z[i]) for z in x])
-            r.append(f"| {t} | {len(x)} | {sum(z[0] for z in x):.1f} - {sum(z[1] for z in x):.1f} | "
-                     f"{sum(z[3] for z in x)} | {ll(0):.4f} | {ll(2):.4f} |")
+            r.append(f"| {t} | {len(x)} | {sum(z[0] for z in x):.1f} - {sum(z[1] for z in x):.1f} | {sum(z[2] for z in x)} |")
+
+    r += ["", "### Oranlar adil orana ne kadar yakın?", "",
+          "%100 başa baş demek. Aday olmak için en az %105 gerekir.", "",
+          "| Şirket | Ne zaman | Oran sayısı | Ortalama | En iyi %5'in sınırı | En yüksek | Aday |", "|---|---|---|---|---|---|---|"]
+    for b in SIRKETLER:
+        for an, ad in (("24", "24 saat"), ("3", "3 saat"), ("son", "10 dakika")):
+            x = [f * min(p[t]) for k in kl.values() if (p := ref(k, an)) for t in HEDEF
+                 if (f := k["o"].get(b, {}).get("an", {}).get(an, {}).get("iyms", {}).get(t))]
+            if x:
+                r.append(f"| {b} | {ad} | {len(x)} | %{np.mean(x) * 100:.0f} | %{np.percentile(x, 95) * 100:.0f} | "
+                         f"%{max(x) * 100:.0f} | {sum(i >= AVANTAJ for i in x)} |")
 
     r += ["", "### 2. Geçmişte aday oynansaydı?", "", "Maça 10 dakika kalan oranlarla.", "",
           "| Şirket | Aday | Gelen | Getiri (%95 aralık) | Hepsini oynamanın getirisi |", "|---|---|---|---|---|"]
