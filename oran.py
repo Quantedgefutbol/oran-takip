@@ -1,7 +1,7 @@
 """1/2 ve 2/1 oran takip sistemi.
 
   python oran.py topla   biten maçların oran geçmişini toplar (geçmiş istekleri kotadan düşmez)
-  python oran.py canli   yaklaşan maçların oranlarına bakar, aday arar (1 istek)
+  python oran.py canli   yaklaşan maçların oranlarına bakar, eşik hesaplar (3 lig başına 1 istek)
 Her iki komut da sonunda RAPOR.md dosyasını yeniler. Para yatırmaz, yalnızca kayıt tutar.
 """
 import difflib
@@ -28,6 +28,8 @@ LIGLER = [("england", "premier league", "E0"), ("spain", "laliga", "SP1"),
           ("germany", "bundesliga", "D1"), ("italy", "serie a", "I1"),
           ("france", "ligue 1", "F1"), ("turkey|turkiye", "super lig", "T1")]
 TOPLA_DK = float(os.environ.get("TOPLA_DK", 40))
+CANLI_SIRKET = "pinnacle"             # canlı istek tek şirket kabul ediyor; eşikler bundan hesaplanır
+LIG_PAKET = 3                         # bir canlı istekte en fazla lig
 KOTA = 235                            # ayda 250 istek var, pay bırakıyoruz
 AVANTAJ = 1.05                        # aday: oran x temkinli ihtimal en az bu kadar
 ESIK = 0.05
@@ -342,19 +344,27 @@ def canli():
         kaydet("yaklasan.json", {"tarih": simdi().isoformat(), "maclar": []})
         return
     ligler = sorted({m["lig"] for m in yakin})
-    kod, v = cagir("odds-by-tournaments", 1.2, tournamentIds=",".join(str(d["ligler"][x]) for x in ligler),
-                   bookmakers=",".join(SIRKETLER))
-    if kod != 200:
-        raise Dur(f"Yaklaşan maç oranları alınamadı (durum {kod}).")
+    gelen, hatalar = [], []
+    for i in range(0, len(ligler), LIG_PAKET):
+        paket = ligler[i:i + LIG_PAKET]
+        kod, v = cagir("odds-by-tournaments", 1.2, bookmaker=CANLI_SIRKET,
+                       tournamentIds=",".join(str(d["ligler"][x]) for x in paket))
+        if kod == 200:
+            gelen += liste(v)
+        elif kod != 404:                          # 404: bu liglerde açık oran yok
+            hatalar.append(f"{'+'.join(paket)}: durum {kod} {json.dumps(v)[:200].replace(KEY, '***')}")
+    print(f"Lig: {', '.join(ligler)} | gelen maç: {len(gelen)}", *hatalar, sep="\n")
+    if hatalar and not gelen:
+        raise Dur("Yaklaşan maç oranları alınamadı.")
     adaylar, tablo = yukle("adaylar.json", {}), []
-    for x in liste(v):
+    for x in gelen:
         m = d["maclar"].get(x.get("fixtureId"))
         bas = zaman(x["startTime"])
         kalan = (bas - simdi()).total_seconds() / 3600
         if not m or not 0 < kalan < 72:
             continue
         o = {}
-        for b in SIRKETLER:
+        for b in (CANLI_SIRKET,):
             s = (x.get("bookmakerOdds") or {}).get(b) or {}
             if s.get("suspended"):
                 continue
@@ -464,7 +474,7 @@ def rapor():
           "**Eşik:** iddaa oranı bu sayının üstündeyse maça bakmaya değer, altındaysa pas.", ""]
     tablo = [m for m in yak["maclar"] if zaman(m["bas"]) > simdi()]
     if tablo:
-        r += ["| Maç | Saat | Eşik 1/2 | Eşik 2/1 | En yüksek 1/2 | En yüksek 2/1 | Karar |", "|---|---|---|---|---|---|---|"]
+        r += ["| Maç | Saat | Eşik 1/2 | Eşik 2/1 | Pinnacle 1/2 | Pinnacle 2/1 | Karar |", "|---|---|---|---|---|---|---|"]
         for m in tablo:
             en = {t: max((f[t] for f in m["iyms"].values() if t in f), default=None) for t in HEDEF}
             karar = [t for t in HEDEF if en[t] and en[t] * min(m["p"][t]) >= AVANTAJ]

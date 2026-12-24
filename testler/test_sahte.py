@@ -48,7 +48,8 @@ def get(u, params=None, timeout=0):
     if y == "fixtures": return Y(200, mac)
     sar = lambda f, kur: {str(PAZ[p]): {"marketActive": True, "outcomes": {str(i): {"players": {"0": kur(fiyat[f][str(i)])}} for i in o.values()}} for p, o in ID.items()}
     if y == "odds-by-tournaments":
-        return Y(200, [dict(fixtureId=m["fixtureId"], startTime=m["startTime"], bookmakerOdds={b: {"suspended": False, "markets": sar(m["fixtureId"], lambda p: {"price": p, "active": True})} for b in oran.SIRKETLER}) for m in mac if m["statusId"] == 0])
+        assert params["bookmaker"] == "pinnacle" and "bookmakers" not in params and len(params["tournamentIds"].split(",")) <= 3
+        return Y(200, [dict(fixtureId=m["fixtureId"], startTime=m["startTime"], bookmakerOdds={b: {"suspended": False, "markets": sar(m["fixtureId"], lambda p: {"price": p, "active": True})} for b in ["pinnacle"]}) for m in mac if m["statusId"] == 0])
     f = params["fixtureId"]; bas = oran.zaman(next(m["startTime"] for m in mac if m["fixtureId"] == f))
     kur = lambda p: [dict(createdAt=Z(bas - timedelta(hours=h)), price=round(max(1.01, p * k), 2), active=True) for h, k in ((70, 1.05), (20, .97), (2, 1), (-1, 3))]
     return Y(200, {"bookmakers": {b: {"markets": sar(f, kur)} for b in oran.SIRKETLER}})
