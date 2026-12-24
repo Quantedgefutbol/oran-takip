@@ -1,6 +1,6 @@
 # 1/2 ve 2/1 oran raporu
 
-Güncelleme: 24.12 17:32 (Türkiye saati). Bu ay kullanılan istek: 9/250.
+Güncelleme: 24.12 17:36 (Türkiye saati). Bu ay kullanılan istek: 10/250.
 
 Bu rapor yalnızca kayıt ve test içindir. Hiçbir satır bahis önerisi değildir.
 
@@ -8,7 +8,16 @@ Bu rapor yalnızca kayıt ve test içindir. Hiçbir satır bahis önerisi değil
 
 **Eşik:** iddaa oranı bu sayının üstündeyse maça bakmaya değer, altındaysa pas.
 
-Şu an listede maç yok.
+| Maç | Saat | Eşik 1/2 | Eşik 2/1 | Pinnacle 1/2 | Pinnacle 2/1 | Karar |
+|---|---|---|---|---|---|---|
+| Aston Villa - Leeds United | 26.12 15:30 | 54 | 41 | 30.29 | 22.28 | pas |
+| Everton FC - Sunderland AFC | 26.12 18:00 | 83 | 44 | 35.21 | 22.64 | pas |
+| Fulham FC - Brighton & Hove Albion | 26.12 18:00 | 37 | 64 | 21.93 | 36.55 | pas |
+| Ipswich Town - Brentford FC | 26.12 18:00 | 32 | 67 | 22.3 | 39.56 | pas |
+| Tottenham Hotspur - AFC Bournemouth | 26.12 18:00 | 48 | 38 | 28.34 | 23 | pas |
+| Hull City - Liverpool FC | 26.12 20:30 | 32 | 87 | 21.19 | 50.47 | pas |
+| Newcastle United - Manchester City | 26.12 23:00 | 31 | 52 | 22.43 | 33.99 | pas |
+| Coventry City - Chelsea FC | 27.12 17:00 | 31 | 65 | 21.44 | 41.01 | pas |
 
 ## Aday karnesi (canlı kayıt)
 
