@@ -1,6 +1,6 @@
 # 1/2 ve 2/1 oran raporu
 
-Güncelleme: 25.12 09:15 (Türkiye saati). Bu ay kullanılan istek: 12/250.
+Güncelleme: 25.12 10:28 (Türkiye saati). Bu ay kullanılan istek: 13/250.
 
 Bu rapor yalnızca kayıt ve test içindir. Hiçbir satır bahis önerisi değildir.
 
