@@ -1,6 +1,6 @@
 # 1/2 ve 2/1 oran raporu
 
-Güncelleme: 26.12 16:29 (Türkiye saati). Bu ay kullanılan istek: 19/250.
+Güncelleme: 26.12 19:15 (Türkiye saati). Bu ay kullanılan istek: 20/250.
 
 Bu rapor yalnızca kayıt ve test içindir. Hiçbir satır bahis önerisi değildir.
 
@@ -10,15 +10,11 @@ Bu rapor yalnızca kayıt ve test içindir. Hiçbir satır bahis önerisi değil
 
 | Maç | Saat | Eşik 1/2 | Eşik 2/1 | Pinnacle 1/2 | Pinnacle 2/1 | Karar |
 |---|---|---|---|---|---|---|
-| Everton FC - Sunderland AFC | 26.12 18:00 | 81 | 44 | 37.27 | 22.91 | pas |
-| Fulham FC - Brighton & Hove Albion | 26.12 18:00 | 38 | 73 | 22.04 | 41.86 | pas |
-| Ipswich Town - Brentford FC | 26.12 18:00 | 31 | 60 | 21.71 | 40.92 | pas |
-| Tottenham Hotspur - AFC Bournemouth | 26.12 18:00 | 49 | 38 | 30.24 | 23.03 | pas |
-| Hull City - Liverpool FC | 26.12 20:30 | 28 | 75 | 20.14 | 58.38 | pas |
-| Newcastle United - Manchester City | 26.12 23:00 | 32 | 47 | 22.31 | 33.46 | pas |
-| Coventry City - Chelsea FC | 27.12 17:00 | 31 | 66 | 21.54 | 40.96 | pas |
-| Manchester United - Nottingham Forest | 27.12 19:30 | 48 | 34 | 30.38 | 21.76 | pas |
-| Crystal Palace - Arsenal FC | 27.12 22:00 | 33 | 114 | 21.33 | 63.56 | pas |
+| Hull City - Liverpool FC | 26.12 20:30 | 28 | 71 | 20.14 | 54.73 | pas |
+| Newcastle United - Manchester City | 26.12 23:00 | 31 | 48 | 22.09 | 34.56 | pas |
+| Coventry City - Chelsea FC | 27.12 17:00 | 31 | 66 | 21.49 | 41.18 | pas |
+| Manchester United - Nottingham Forest | 27.12 19:30 | 47 | 34 | 29.77 | 21.99 | pas |
+| Crystal Palace - Arsenal FC | 27.12 22:00 | 33 | 115 | 21.36 | 64.5 | pas |
 
 ## Aday karnesi (canlı kayıt)
 
