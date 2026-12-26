@@ -1,6 +1,6 @@
 # 1/2 ve 2/1 oran raporu
 
-Güncelleme: 25.12 19:25 (Türkiye saati). Bu ay kullanılan istek: 16/250.
+Güncelleme: 26.12 07:45 (Türkiye saati). Bu ay kullanılan istek: 16/250.
 
 Bu rapor yalnızca kayıt ve test içindir. Hiçbir satır bahis önerisi değildir.
 
@@ -27,7 +27,7 @@ Toplam aday: 0, sonuçlanan: 0, gelen: 0. Getiri: yorum için az
 
 ## Geçmiş test
 
-Toplanan maç: 642, sonucu bilinen: 642. Gelen: 1/2 17, 2/1 16.
+Toplanan maç: 996, sonucu bilinen: 989. Gelen: 1/2 28, 2/1 22.
 
 ### 1. Model gerçeği tutuyor mu?
 
@@ -35,8 +35,8 @@ Beklenen ile gelen yakınsa model sağlam.
 
 | Sonuç | Maç | Beklenen (iki yöntem) | Gelen |
 |---|---|---|---|
-| 1/2 | 624 | 13.0 - 13.2 | 17 |
-| 2/1 | 624 | 16.0 - 16.3 | 15 |
+| 1/2 | 964 | 19.7 - 20.0 | 28 |
+| 2/1 | 964 | 24.2 - 24.6 | 21 |
 
 ### Oranlar adil orana ne kadar yakın?
 
@@ -44,15 +44,15 @@ Beklenen ile gelen yakınsa model sağlam.
 
 | Şirket | Ne zaman | Oran sayısı | Ortalama | En iyi %5'in sınırı | En yüksek | Aday |
 |---|---|---|---|---|---|---|
-| pinnacle | 24 saat | 302 | %62 | %79 | %86 | 0 |
-| pinnacle | 3 saat | 301 | %65 | %82 | %90 | 0 |
-| pinnacle | 10 dakika | 303 | %65 | %81 | %95 | 0 |
-| bet365 | 24 saat | 844 | %56 | %67 | %73 | 0 |
-| bet365 | 3 saat | 874 | %56 | %68 | %72 | 0 |
-| bet365 | 10 dakika | 689 | %56 | %68 | %79 | 0 |
-| 1xbet | 24 saat | 1234 | %66 | %76 | %82 | 0 |
-| 1xbet | 3 saat | 1244 | %66 | %77 | %114 | 1 |
-| 1xbet | 10 dakika | 1222 | %56 | %72 | %130 | 1 |
+| pinnacle | 24 saat | 775 | %59 | %76 | %86 | 0 |
+| pinnacle | 3 saat | 771 | %63 | %80 | %90 | 0 |
+| pinnacle | 10 dakika | 771 | %62 | %79 | %97 | 0 |
+| bet365 | 24 saat | 1276 | %56 | %67 | %73 | 0 |
+| bet365 | 3 saat | 1320 | %56 | %67 | %72 | 0 |
+| bet365 | 10 dakika | 1114 | %56 | %68 | %79 | 0 |
+| 1xbet | 24 saat | 1710 | %66 | %76 | %82 | 0 |
+| 1xbet | 3 saat | 1724 | %66 | %77 | %114 | 1 |
+| 1xbet | 10 dakika | 1693 | %56 | %73 | %130 | 1 |
 
 ### 2. Geçmişte aday oynansaydı?
 
@@ -60,9 +60,9 @@ Maça 10 dakika kalan oranlarla.
 
 | Şirket | Aday | Gelen | Getiri (%95 aralık) | Hepsini oynamanın getirisi |
 |---|---|---|---|---|
-| pinnacle | 0 | 0 | yorum için az | %-51.7 (-85.9 / -11.1) |
-| bet365 | 0 | 0 | yorum için az | %-39.9 (-65.4 / -11.2) |
-| 1xbet | 1 | 0 | yorum için az | %-37.6 (-58.9 / -14.0) |
+| pinnacle | 0 | 0 | yorum için az | %-28.5 (-60.7 / +5.6) |
+| bet365 | 0 | 0 | yorum için az | %-29.9 (-54.4 / -3.7) |
+| 1xbet | 1 | 0 | yorum için az | %-33.0 (-52.2 / -12.4) |
 
 ### 3. Oran hareketi bilgi veriyor mu?
 
@@ -70,15 +70,15 @@ Maça 10 dakika kalan oranlarla.
 
 | Şirket | Hareket | Durum | Gelen | Oranın söylediği | Getiri (%95 aralık) |
 |---|---|---|---|---|---|
-| pinnacle | düştü | 39 | 2 | 1.5 | yorum için az |
-| pinnacle | yatay | 129 | 2 | 5.0 | yorum için az |
-| pinnacle | yükseldi | 132 | 2 | 4.3 | yorum için az |
-| bet365 | düştü | 115 | 3 | 5.0 | yorum için az |
-| bet365 | yatay | 394 | 13 | 15.8 | %-24.4 (-63.3 / +19.7) |
-| bet365 | yükseldi | 140 | 1 | 5.1 | yorum için az |
-| 1xbet | düştü | 998 | 27 | 42.3 | %-35.2 (-59.2 / -8.5) |
-| 1xbet | yatay | 186 | 3 | 6.6 | yorum için az |
-| 1xbet | yükseldi | 64 | 1 | 1.8 | yorum için az |
+| pinnacle | düştü | 89 | 2 | 3.5 | yorum için az |
+| pinnacle | yatay | 328 | 5 | 12.7 | %-52.1 (-90.2 / -1.8) |
+| pinnacle | yükseldi | 346 | 11 | 11.1 | %+3.4 (-52.1 / +67.3) |
+| bet365 | düştü | 213 | 4 | 9.3 | yorum için az |
+| bet365 | yatay | 604 | 18 | 23.5 | %-28.1 (-59.6 / +7.1) |
+| bet365 | yükseldi | 225 | 7 | 7.8 | %-1.3 (-69.3 / +81.2) |
+| 1xbet | düştü | 1382 | 36 | 57.7 | %-34.9 (-56.0 / -11.8) |
+| 1xbet | yatay | 236 | 4 | 8.3 | yorum için az |
+| 1xbet | yükseldi | 98 | 3 | 2.7 | yorum için az |
 
 ### 4. Marj maça yaklaşınca artıyor mu?
 
@@ -86,8 +86,8 @@ Maça 10 dakika kalan oranlarla.
 
 | Şirket | 24 saat | 3 saat | 1 saat | 10 dakika |
 |---|---|---|---|---|
-| pinnacle | %11.5 (n=149) | %9.9 (n=148) | %9.8 (n=150) | %9.8 (n=149) |
-| bet365 | %19.5 (n=422) | %19.4 (n=437) | %19.4 (n=446) | %19.5 (n=344) |
-| 1xbet | %20.5 (n=629) | %20.6 (n=631) | %20.6 (n=629) | %22.2 (n=627) |
+| pinnacle | %11.6 (n=383) | %9.9 (n=376) | %9.9 (n=376) | %9.9 (n=379) |
+| bet365 | %19.6 (n=638) | %19.5 (n=659) | %19.5 (n=657) | %19.5 (n=557) |
+| 1xbet | %20.5 (n=868) | %20.6 (n=872) | %20.6 (n=871) | %22.2 (n=866) |
 
 Parantezdeki aralık sıfırı içeriyorsa sonuç şansla açıklanabilir.
