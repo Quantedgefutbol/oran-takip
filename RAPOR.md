@@ -1,6 +1,6 @@
 # 1/2 ve 2/1 oran raporu
 
-Güncelleme: 26.12 07:45 (Türkiye saati). Bu ay kullanılan istek: 16/250.
+Güncelleme: 26.12 11:16 (Türkiye saati). Bu ay kullanılan istek: 17/250.
 
 Bu rapor yalnızca kayıt ve test içindir. Hiçbir satır bahis önerisi değildir.
 
@@ -10,16 +10,16 @@ Bu rapor yalnızca kayıt ve test içindir. Hiçbir satır bahis önerisi değil
 
 | Maç | Saat | Eşik 1/2 | Eşik 2/1 | Pinnacle 1/2 | Pinnacle 2/1 | Karar |
 |---|---|---|---|---|---|---|
-| Aston Villa - Leeds United | 26.12 15:30 | 54 | 40 | 30.32 | 22.43 | pas |
-| Everton FC - Sunderland AFC | 26.12 18:00 | 83 | 44 | 35.77 | 22.61 | pas |
-| Fulham FC - Brighton & Hove Albion | 26.12 18:00 | 37 | 64 | 21.89 | 37.01 | pas |
-| Ipswich Town - Brentford FC | 26.12 18:00 | 33 | 70 | 23 | 37.86 | pas |
-| Tottenham Hotspur - AFC Bournemouth | 26.12 18:00 | 50 | 39 | 28.74 | 22.85 | pas |
-| Hull City - Liverpool FC | 26.12 20:30 | 32 | 86 | 21.14 | 50.63 | pas |
-| Newcastle United - Manchester City | 26.12 23:00 | 31 | 52 | 22.37 | 33.88 | pas |
+| Aston Villa - Leeds United | 26.12 15:30 | 53 | 38 | 31.32 | 22.99 | pas |
+| Everton FC - Sunderland AFC | 26.12 18:00 | 73 | 42 | 34.96 | 23.28 | pas |
+| Fulham FC - Brighton & Hove Albion | 26.12 18:00 | 36 | 68 | 21.37 | 43.03 | pas |
+| Ipswich Town - Brentford FC | 26.12 18:00 | 31 | 62 | 21.5 | 42.7 | pas |
+| Tottenham Hotspur - AFC Bournemouth | 26.12 18:00 | 48 | 38 | 29.22 | 23.61 | pas |
+| Hull City - Liverpool FC | 26.12 20:30 | 28 | 78 | 19.88 | 61.45 | pas |
+| Newcastle United - Manchester City | 26.12 23:00 | 32 | 49 | 22.77 | 34.01 | pas |
 | Coventry City - Chelsea FC | 27.12 17:00 | 31 | 66 | 21.54 | 40.96 | pas |
-| Manchester United - Nottingham Forest | 27.12 19:30 | 49 | 33 | 31.68 | 20.95 | pas |
-| Crystal Palace - Arsenal FC | 27.12 22:00 | 33 | 109 | 21.05 | 61.76 | pas |
+| Manchester United - Nottingham Forest | 27.12 19:30 | 48 | 34 | 30.38 | 21.76 | pas |
+| Crystal Palace - Arsenal FC | 27.12 22:00 | 33 | 112 | 21.33 | 63.56 | pas |
 
 ## Aday karnesi (canlı kayıt)
 
